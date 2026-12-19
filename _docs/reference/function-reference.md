@@ -18,7 +18,7 @@ An expression is something that can be evaluated to a value. Expressions may con
 
 * Boolean: "true" or "false", without quotes.
 
-* Real: any number with a decimal point. Numbers are assumed to be d ecimal; use ToDouble(value) to convert to double.
+* Real: any number with a decimal point. Numbers are assumed to be decimal; use ToDouble(value) to convert to double.
 
 * Integer: any number without a decimal point.
 
