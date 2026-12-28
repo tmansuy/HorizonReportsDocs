@@ -15,7 +15,7 @@ parent: Home
 
 * An administrator can force MFA on for a user. In that case, email based MFA will be used for the user's filled in email address. 
 
-* A new button available in the Options dialog allows you to replace/rename an existing email recipient in schedules and reports. 
+* The old Saved Email Addresses tab in Options is now called Manage Email Addresses. It also has a new Change Email Address button available that allows you to replace/rename an existing email recipient in schedules and reports. 
 
 * You can now specify just a reply to email address in email settings, but leave all other settings blank. This allows you to use the default email settings defined for the project, but with a customized reply to setting. 
 
