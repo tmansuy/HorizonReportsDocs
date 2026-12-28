@@ -5,56 +5,51 @@ nav_order: 2
 parent: Home
 ---
 
-# Version 1.4
+# Version 1.5
 
-* A new "Ignore by Default" setting is available for ask-at-runtime [filter conditions]({% link _docs/creating-reports/filtering/including-records.md %}). If turned on for a filter condition, it will be automatically ignored when prompting for values. This is useful if you want to add a set of pre-defined filter conditions for a report that aren't normally part of the query, but are still handy if you need to further refine the results.
+* Horizon Reports now supports a new report type called a Notification. A notification allows you to periodically check a database value or a URL for a certain condition (for example, a notification that checks if a URL is not available), and will send an informational email if the condition is true. 
 
-* If a report has more than one filter set defined, you are now prompted for which filter set to use when [previewing]({% link _docs/creating-reports/previewing.md %}) the report. 
+* Added support for dynamically evaluating ask-at-runtime filter values that use a database expression, so that when the report is run, you get the evaluated value pre-filled for that condition.
 
-* A new [Export All Reports]({% link _docs/creating-reports/importing-and-exporting-reports.md %}) button can be used to generate a zip file containing all reports. 
+* Email based MFA is now a supported option. 
 
-* Scheduled emails sent with the [Combine Email Attachments]({% link _docs/configuration/scheduling.md %}) option now support using a Horizon Reports role as a recipient. Any users in that role that have email addresses defined will be considered valid recipients when sending schedules.
+* An administrator can force MFA on for a user. In that case, email based MFA will be used for the user's filled in email address. 
 
-* Excel data only output types now support [conditional formats]({% link _docs/creating-reports/quick-reports/step2.md %}) for font and color. 
+* A new button available in the Options dialog allows you to replace/rename an existing email recipient in schedules and reports. 
 
-* [Scheduled tasks]({% link _docs/configuration/scheduling.md %}) are more resilient. If a report failure occurs during a schedule run, the schedule will now continue with the remaining reports, rather than halting. 
+* You can now specify just a reply to email address in email settings, but leave all other settings blank. This allows you to use the default email settings defined for the project, but with a customized reply to setting. 
 
-* When entering email addresses for a scheduled task, you can now use the space and semicolon keys to denote the end of an address in addition to the previously supported comma.
+* Greatly improved the performance when bulk deleting reports from the Manage Reports dialog.
 
-* Expressions for "Send to database" [formulas]({% link _docs/creating-reports/formulas.md %}) are no longer processed in any way. This opens up the ability to send native expressions to the database engine that previously might not have been recognized by Horizon Report's generic SQL Parser. 
+* Templates now automatically get reloaded when one has been edited. 
 
-* You can now open an [advanced layout]({% link _docs/creating-reports/advanced-layout-designer/index.md %}) containing a chart control with a configuration issue so it can be fixed. 
+* You can now toggle the display of the real table and fields names from the filter step of the report wizards. 
 
-* [Crosstab templates]({% link _docs/creating-reports/templates.md %}) now support the GroupFooterSummaryFieldStyle. This can be used to apply specific styling to the subtotal lines that result from having multiple row fields.
+* When creating a SQL passthrough report, a progress indicator is now displayed when evaluating the query. 
 
 ## Bug Fixes
 
-* Fixed an issue with Batch reports not being eligible for direct sending via email.
+* Fixed a bug that caused only the date part of a schedule trigger to get converted to UTC. 
 
-* Fixed an issue with the defined separator character not being used when outputting to a data only delimited format.
+* Fixed an issue with typeahead lookups not working in some places. 
 
-* Fixed an issue with the percent of total calculating not being accurate on a summary report.
+* Fixed an issue that allowed saving a broken expression based filter. Also allowed opening reports with this problem so they can be repaired. 
 
-* Fixed a top margin spacing issue for crosstab reports with embedded subreports.
+* Fixed a bug that caused a formula to be added multiple times to a report. 
 
-* Fixed an issue with the alignment of a style in a Crosstab not being applied.
+* Fixed a bug where customized join settings for a report were not saved properly. 
 
-* Fixed an issue with the Active Directory Auth setting not being persisted.
+* The fields in the security dialog should now be ignored by password manager addons in the browser.
 
-* Fixed an issue with the save button being available for built in roles.
+* Fixed a bug that prevented editing the export options for a report from the preview window.
 
-* Fixed an error that would rarely appear when navigating back to the Report Explorer from a wizard.
+* Fixed a bug with cron triggers not being loaded properly when editing an existing schedule.
 
-* Fixed an issue that would cause tenant membership to not be registered properly when calculating access rights.
+* Fixed a bug where duplicate roles would appear in the Manage Tags dialog.
 
-* Fixed an issue where the Advanced Report Properties dialog would not work for passthrough reports. 
+* A report now requires at least one field to be added to it before it can be filtered.
 
-* Fixed an issue with filter sets not working for SQL Passthrough reports. 
+* Fixed an issue causing the wrong Created On date to be displayed for a template.
 
-* Fixed a bug where a Pivot control in an advanced layout would be assigned the wrong data source. 
 
-* Fixed an issue that caused the missing virtual table error to appear multiple times when editing a report that has this problem.
 
-* Fixed a bug that occurred when editing the Crosstab Standard Unicode template. 
-
-* Fixed an issue that would occur when you try to delete more than one report at a time from the Manage Reports interface.
