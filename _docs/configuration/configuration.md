@@ -66,7 +66,9 @@ Click the *Test settings* button to test that the email settings are correct by 
 
 ![](/assets/images/optionssavedemail.png)
 
-The Saved Email Addresses page allows you to manage any email addresses that have been saved after being entered in the export options for a report. To remove an email address that has been saved, select it in the list, and then click the ![](/assets/images/deleteicon.png) button.
+The Manage Email Addresses page allows you to manage any email addresses that have been saved after being entered in the export options for a report. To remove an email address that has been saved, select it in the list, and then click the ![](/assets/images/deleteicon.png) button.
+
+You can also the Change Email Address tool from this section, which allows you to change an email address in schedules and reports in bulk.
 
 ![](/assets/images/optionsserver.png)
 
@@ -80,7 +82,7 @@ The Server Settings page is only available for users in the Administrator role. 
 
 ![](/assets/images/optionstwofactor.png)
 
-If you require extra security for your user account, you can enable Two-factor authentication on this tab. When this tab is opened initially, the status will be listed as *Disabled*. To enable Two-factor authentication, click the **Enable** button, and follow the on-screen instructions that appear. Once enabled, you'll be prompted to enter a token from your authenticator app each time you log in.
+If you require extra security for your user account, you can enable Multi-factor authentication on this tab. When this tab is opened initially, the status will be listed as *Disabled*. To enable Multi-factor authentication, click the **Enable** button, and follow the on-screen instructions that appear. Once enabled, you'll be prompted to enter a token from your authenticator app each time you log in.
 
-To disable Two-factor authentication once it's enabled, click the **Disable** button. You'll be prompted to enter the token from your authenticator app.
+To disable Multi-factor authentication once it's enabled, click the **Disable** button. You'll be prompted to enter the token from your authenticator app or email.
 

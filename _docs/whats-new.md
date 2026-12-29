@@ -7,25 +7,25 @@ parent: Home
 
 # Version 1.5
 
-* Horizon Reports now supports a new report type called a Notification. A notification allows you to periodically check a database value or a URL for a certain condition (for example, a notification that checks if a URL is not available), and will send an informational email if the condition is true. 
+* Horizon Reports now supports a new report type called a [Notification]({% link _docs/configuration/notifications.md %}). A notification allows you to periodically evaluate a SQL Expression or check a URL for a certain condition (for example, a notification that checks if a URL is not available), and will send an informational email if the condition is true. 
 
-* Added support for dynamically evaluating ask-at-runtime filter values that use a database expression, so that when the report is run, you get the evaluated value pre-filled for that condition.
+* Added support for dynamically evaluating ask-at-runtime [filter values]({% link _docs/creating-reports/filtering/including-records.md %}) that use a database expression, so that when the report is run, you get the evaluated value pre-filled for that condition.
 
-* Email based MFA is now a supported option. 
+* Email based [MFA]({% link _docs/configuration/configuration.md %}) is now a supported option. 
 
-* An administrator can force MFA on for a user. In that case, email based MFA will be used for the user's filled in email address. 
+* An administrator can force MFA on for a user. In that case, email based MFA will be used for the user's [filled in email address]({% link _docs/configuration/security.md %}). 
 
-* The old Saved Email Addresses tab in Options is now called Manage Email Addresses. It also has a new Change Email Address button available that allows you to replace/rename an existing email recipient in schedules and reports. 
+* The old Saved Email Addresses tab in Options is now called [Manage Email Addresses]({% link _docs/configuration/configuration.md %}). It also has a new Change Email Address button available that allows you to replace/rename an existing email recipient in schedules and reports. 
 
 * You can now specify just a reply to email address in email settings, but leave all other settings blank. This allows you to use the default email settings defined for the project, but with a customized reply to setting. 
 
-* Greatly improved the performance when bulk deleting reports from the Manage Reports dialog.
+* Greatly improved the performance when bulk deleting reports from the [Manage Reports]({% link _docs/configuration/managing-reports.md %}) dialog.
 
-* Templates now automatically get reloaded when one has been edited. 
+* [Templates]({% link _docs/creating-reports/templates.md %}) now automatically get reloaded when one has been edited. 
 
 * You can now toggle the display of the real table and fields names from the filter step of the report wizards. 
 
-* When creating a SQL passthrough report, a progress indicator is now displayed when evaluating the query. 
+* When creating a [SQL passthrough report]({% link _docs/creating-reports/sql-passthrough.md %}), a progress indicator is now displayed when evaluating the query. 
 
 ## Bug Fixes
 
